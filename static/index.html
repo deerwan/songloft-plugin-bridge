@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridge</title>
+  <style>
+    /* 仅使用主程序注入的 --md-* 变量，不硬编码颜色、不打包字体/公共样式 */
+    body { margin: 0; padding: 16px; background: var(--md-surface); color: var(--md-on-surface); font-family: system-ui, -apple-system, sans-serif; }
+    h1 { font-size: 18px; margin: 0 0 12px; }
+    pre { background: var(--md-surface-variant); color: var(--md-on-surface-variant); padding: 12px; border-radius: 8px; overflow: auto; font-size: 13px; line-height: 1.5; }
+    .err { color: var(--md-error); }
+  </style>
+</head>
+<body>
+  <h1>Bridge · 通用流桥接</h1>
+  <pre id="output">加载中...</pre>
+  <script src="static/js/app.js"></script>
+</body>
+</html>

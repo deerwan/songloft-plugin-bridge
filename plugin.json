@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
+  "name": "Bridge",
+  "version": "0.1.0",
+  "description": "Bridge（通用流桥接）",
+  "author": "deerwan",
+  "homepage": "https://github.com/deerwan/songloft-plugin-bridge",
+  "license": "Apache-2.0",
+  "icon": "icon.svg",
+  "entryPath": "bridge",
+  "main": "main.js",
+  "minHostVersion": "1.3.0",
+  "permissions": ["storage","inter-plugin"],
+  "publicPaths": ["/stream", "/settings"],
+  "updateUrl": "https://raw.githubusercontent.com/deerwan/songloft-plugin-bridge/main/plugin.json",
+  "download_url": "https://github.com/deerwan/songloft-plugin-bridge/releases/download/v0.1.0/bridge.jsplugin.zip",
+  "entryHash": "",
+  "zipHash": ""
+}

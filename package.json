@@ -1,0 +1,18 @@
+{
+  "name": "bridge",
+  "version": "0.1.0",
+  "description": "Bridge（通用流桥接）",
+  "private": true,
+  "scripts": {
+    "build": "songloft-plugin build",
+    "dev": "songloft-plugin dev",
+    "validate": "songloft-plugin validate",
+    "publish:release": "songloft-plugin publish"
+  },
+  "devDependencies": {
+    "@songloft/plugin-sdk": "^2.13.0",
+    "@songloft/client-sdk": "^2.13.0",
+    "@songloft/plugin-builder": "^2.13.0",
+    "typescript": "^5.7.0"
+  }
+}
