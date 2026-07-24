@@ -10,8 +10,14 @@
   "entryPath": "bridge",
   "main": "main.js",
   "minHostVersion": "1.3.0",
-  "permissions": ["storage","inter-plugin"],
-  "publicPaths": ["/stream", "/settings"],
+  "permissions": [
+    "storage",
+    "inter-plugin"
+  ],
+  "publicPaths": [
+    "/stream",
+    "/settings"
+  ],
   "updateUrl": "https://raw.githubusercontent.com/deerwan/songloft-plugin-bridge/main/plugin.json",
   "download_url": "https://github.com/deerwan/songloft-plugin-bridge/releases/download/v0.1.0/bridge.jsplugin.zip",
   "entryHash": "",
